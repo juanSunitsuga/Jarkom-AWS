@@ -1,0 +1,1 @@
+import{s as e}from"./analyticApi-5Q0uqWst.js";function i(){function n(t,a){e({type:"PAGE",targetId:t,url:a})}function r(t){e({type:"PRODUCT",targetId:t,url:t})}return{trackPageView:n,trackProductClick:r}}export{i as u};

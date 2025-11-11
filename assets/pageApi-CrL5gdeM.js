@@ -1,0 +1,1 @@
+import{av as s}from"./index-BmAXPDyb.js";const o=async a=>(await s.get(`/pages/${a}`)).data.data,p=async a=>(await s.put("/pages/homepage",a)).data,r=async(a,e)=>(await s.put("/pages/tentang-kami",e)).data;export{r as a,o as g,p as u};
